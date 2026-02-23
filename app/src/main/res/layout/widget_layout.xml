@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/widget_bg"
+    android:padding="10dp"
+    android:gravity="center_vertical"
+    android:weightSum="6">
+
+    <!-- İMSAK -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+        <TextView android:id="@+id/tv_imsak_label"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="İMSAK" android:textSize="6sp" android:textStyle="bold"
+            android:textColor="#9a8f7a"/>
+        <TextView android:id="@+id/tv_imsak"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="06:06" android:textSize="11sp" android:textStyle="bold"
+            android:textColor="#8a6a14"/>
+    </LinearLayout>
+
+    <!-- GÜNEŞ -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+        <TextView android:id="@+id/tv_gunes_label"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="GÜNEŞ" android:textSize="6sp" android:textStyle="bold"
+            android:textColor="#9a8f7a"/>
+        <TextView android:id="@+id/tv_gunes"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="07:17" android:textSize="11sp" android:textStyle="bold"
+            android:textColor="#8a6a14"/>
+    </LinearLayout>
+
+    <!-- ÖĞLE -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+        <TextView android:id="@+id/tv_ogle_label"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ÖĞLE" android:textSize="6sp" android:textStyle="bold"
+            android:textColor="#9a8f7a"/>
+        <TextView android:id="@+id/tv_ogle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="13:09" android:textSize="11sp" android:textStyle="bold"
+            android:textColor="#8a6a14"/>
+    </LinearLayout>
+
+    <!-- İKİNDİ -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+        <TextView android:id="@+id/tv_ikindi_label"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="İKİNDİ" android:textSize="6sp" android:textStyle="bold"
+            android:textColor="#9a8f7a"/>
+        <TextView android:id="@+id/tv_ikindi"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="16:11" android:textSize="11sp" android:textStyle="bold"
+            android:textColor="#8a6a14"/>
+    </LinearLayout>
+
+    <!-- AKŞAM -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+        <TextView android:id="@+id/tv_aksam_label"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="AKŞAM" android:textSize="6sp" android:textStyle="bold"
+            android:textColor="#9a8f7a"/>
+        <TextView android:id="@+id/tv_aksam"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="18:40" android:textSize="11sp" android:textStyle="bold"
+            android:textColor="#8a6a14"/>
+    </LinearLayout>
+
+    <!-- YATSI -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+        <TextView android:id="@+id/tv_yatsi_label"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="YATSI" android:textSize="6sp" android:textStyle="bold"
+            android:textColor="#9a8f7a"/>
+        <TextView android:id="@+id/tv_yatsi"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="19:56" android:textSize="11sp" android:textStyle="bold"
+            android:textColor="#8a6a14"/>
+    </LinearLayout>
+
+</LinearLayout>
